@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SuLy — вьетнамская кухня</title>
+    <meta
+      name="description"
+      content="Кафе SuLy — вьетнамская кухня в Ульяновске. Фо, бун, вок, закуски и салаты."
+    />
+    <link rel="icon" href="assets/logo-crop.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=2" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrap header__inner">
+        <a class="brand" href="#top" aria-label="SuLy — на главную">
+          <img src="assets/logo-crop.jpg" alt="Логотип SuLy" width="56" height="68" />
+          <span>
+            <strong>SULY</strong>
+            <small>вьетнамская кухня</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav-btn" href="#about">О нас</a>
+          <a class="nav-btn nav-btn--accent" href="#menu">Меню</a>
+        </nav>
+        <a class="header__phone" href="tel:+79603637098">+7 (960) 363-70-98</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero__inner">
+          <img
+            class="hero__logo"
+            src="assets/logo-crop.jpg"
+            alt="SuLy — вьетнамская кухня"
+            width="320"
+            height="385"
+          />
+          <p class="hero__eyebrow">Кафе в Ульяновске</p>
+          <h1>Вкус Вьетнама рядом с домом</h1>
+          <p class="hero__lead">
+            Фо, бун, вок и закуски — в уютной атмосфере, куда хочется возвращаться.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#menu">Смотреть меню</a>
+            <a class="btn btn--ghost" href="#about">О нас</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="wrap about__grid">
+          <div class="about__intro">
+            <p class="section-kicker">О нас</p>
+            <h2>Кафе SuLy</h2>
+            <p class="about__note">Три кафе в Ульяновске, одна кухня и одна атмосфера.</p>
+          </div>
+          <div class="about__card">
+            <p class="about__text">
+              Вьетнамская кухня Suly — это в первую очередь не только заведение, где можно вкусно
+              покушать, но и то место, где вы сможете полностью погрузиться в комфортную атмосферу.
+              Уютный интерьер и изысканная кухня сделают ваш обед или ужин незабываемым. Мы рады
+              нашим гостям и всегда стремимся их приятно удивить. Мы верим, что только качественные
+              продукты способны создать волшебство на вашей тарелке. Тщательный выбор ингредиентов
+              гарантирует непревзойденный вкус и питательность.
+            </p>
+            <ul class="about__meta">
+              <li>
+                <span>Режим работы</span>
+                <strong>Ежедневно с 10:30 до 22:30</strong>
+              </li>
+              <li>
+                <span>Телефон</span>
+                <strong><a href="tel:+79603637098">+7 (960) 363-70-98</a></strong>
+              </li>
+              <li>
+                <span>ВКонтакте</span>
+                <strong
+                  ><a href="https://vk.ru/suly73vietnam" target="_blank" rel="noreferrer"
+                    >vk.ru/suly73vietnam</a
+                  ></strong
+                >
+              </li>
+            </ul>
+            <div class="about__addresses">
+              <h3>Адреса в Ульяновске</h3>
+              <ol>
+                <li>просп. Ливанова, 5, микрорайон Новый Город</li>
+                <li>Юго-западная ул., 18, 1 этаж, Засвияжский район</li>
+                <li>ул. Александра Невского, 4А, корп. 1, микрорайон Новая Жизнь-2</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu" id="menu">
+        <div class="wrap">
+          <div class="menu__head">
+            <div>
+              <p class="section-kicker">Меню</p>
+              <h2>Блюда SuLy</h2>
+              <p class="menu__hint">У каждого блюда своя кнопка «Состав».</p>
+            </div>
+            <div class="filters" role="tablist" aria-label="Разделы меню">
+              <button class="filter is-active" type="button" data-filter="all">Все</button>
+              <button class="filter" type="button" data-filter="noodles">Лапша</button>
+              <button class="filter" type="button" data-filter="soups">Супы</button>
+              <button class="filter" type="button" data-filter="snacks">Закуски</button>
+              <button class="filter" type="button" data-filter="salads">Салаты</button>
+              <button class="filter" type="button" data-filter="wok">Вок</button>
+            </div>
+          </div>
+          <div class="menu-grid" id="menu-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <img src="assets/logo-crop.jpg" alt="" width="72" height="87" />
+        <p>SuLy · вьетнамская кухня · Ульяновск</p>
+        <a href="https://vk.ru/suly73vietnam" target="_blank" rel="noreferrer">Мы во ВКонтакте</a>
+      </div>
+    </footer>
+
+    <div class="modal" id="sostav-modal" hidden>
+      <div class="modal__backdrop" data-close></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="sostav-title">
+        <button class="modal__close" type="button" data-close aria-label="Закрыть">×</button>
+        <img id="sostav-image" alt="" />
+        <div class="modal__body">
+          <p class="section-kicker" id="sostav-category"></p>
+          <h3 id="sostav-title"></h3>
+          <p class="modal__price" id="sostav-price"></p>
+          <p class="modal__label">Состав</p>
+          <p class="modal__text" id="sostav-text"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
