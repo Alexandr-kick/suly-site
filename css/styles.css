@@ -65,10 +65,10 @@ a {
 }
 
 .brand img {
-  width: 48px;
-  height: 58px;
+  width: 52px;
+  height: 52px;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 50%;
   background: #000;
 }
 
@@ -139,8 +139,11 @@ a {
 
 .hero__logo {
   width: min(280px, 70vw);
+  height: min(280px, 70vw);
   margin: 0 auto 18px;
-  border-radius: 28px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #000;
 }
 
 .hero__eyebrow,
@@ -208,14 +211,46 @@ a {
   padding: 28px 0 80px;
 }
 
-.about__grid {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 32px;
-  align-items: start;
+.about__panel {
+  width: min(1160px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 28px 36px;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 24px;
+  background: var(--bg);
+  animation: about-glow 2.8s ease-in-out infinite;
+}
+
+.about__intro {
+  margin-bottom: 24px;
+}
+
+@keyframes about-glow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 4px rgba(255, 255, 255, 0.28),
+      0 0 12px rgba(255, 255, 255, 0.12);
+  }
+
+  50% {
+    box-shadow:
+      0 0 8px rgba(255, 255, 255, 0.7),
+      0 0 22px rgba(255, 255, 255, 0.32);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about__panel {
+    animation: none;
+    box-shadow:
+      0 0 8px rgba(255, 255, 255, 0.45),
+      0 0 18px rgba(255, 255, 255, 0.2);
+  }
 }
 
 .about h2,
+.locations h2,
 .menu h2 {
   font-size: clamp(28px, 4vw, 42px);
 }
@@ -226,59 +261,117 @@ a {
 }
 
 .about__card {
-  background: var(--cream);
-  color: var(--ink);
-  border-radius: var(--radius);
-  padding: 36px;
-  box-shadow: var(--shadow);
+  width: 100%;
+  background: var(--bg);
+  color: #fff;
+  border-radius: 0;
+  padding: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  line-height: 1.4;
 }
 
 .about__text {
   margin: 0;
   font-family: "Cormorant Garamond", serif;
-  font-size: clamp(24px, 2.4vw, 30px);
-  line-height: 1.45;
-  font-weight: 500;
-  font-style: italic;
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 400;
+  font-style: normal;
 }
 
-.about__meta {
-  list-style: none;
-  padding: 0;
-  margin: 28px 0 0;
+.locations {
+  margin-top: 48px;
+}
+
+.locations h2 {
+  margin: 0 0 22px;
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+}
+
+.locations__grid {
   display: grid;
-  gap: 14px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
 }
 
-.about__meta li {
+.location-card {
   display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(27, 27, 27, 0.08);
+  flex-direction: column;
+  min-height: 100%;
+  padding: 22px 20px 20px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg-soft);
 }
 
-.about__meta span {
-  color: #6d655d;
+.location-card__district {
+  margin: 0 0 8px;
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
-.about__meta a {
-  color: var(--orange-deep);
+.location-card h3 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.location-card__place {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.location-card__meta {
+  margin: 18px 0 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.location-card__meta div {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.location-card__meta dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.location-card__meta dd {
+  margin: 4px 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.location-card__meta a {
+  color: #fff;
   text-decoration: none;
 }
 
-.about__addresses {
-  margin-top: 28px;
+.location-card__map {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--orange);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
 }
 
-.about__addresses h3 {
-  margin: 0 0 10px;
-  font-size: 16px;
-}
-
-.about__addresses ol {
-  margin: 0;
-  padding-left: 18px;
+.location-card__map:hover {
+  background: var(--orange-deep);
 }
 
 .menu {
@@ -391,10 +484,10 @@ a {
 }
 
 .footer img {
-  width: 56px;
-  height: 68px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 50%;
   background: #000;
 }
 
@@ -483,12 +576,11 @@ a {
 }
 
 @media (max-width: 900px) {
-  .about__grid,
   .menu-grid {
     grid-template-columns: 1fr 1fr;
   }
 
-  .about__grid {
+  .locations__grid {
     grid-template-columns: 1fr;
   }
 
@@ -541,13 +633,13 @@ a {
     font-size: 13px;
   }
 
-  .about__card {
-    padding: 22px;
+  .about__panel {
+    padding: 22px 16px 24px;
+    border-radius: 18px;
   }
 
-  .about__meta li {
-    flex-direction: column;
-    gap: 4px;
+  .location-card h3 {
+    font-size: 24px;
   }
 
   .footer__inner {

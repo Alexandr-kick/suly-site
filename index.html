@@ -15,13 +15,13 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=2" />
+    <link rel="stylesheet" href="css/styles.css?v=5" />
   </head>
   <body>
     <header class="header">
       <div class="wrap header__inner">
         <a class="brand" href="#top" aria-label="SuLy — на главную">
-          <img src="assets/logo-crop.jpg" alt="Логотип SuLy" width="56" height="68" />
+          <img src="assets/logo-crop.jpg" alt="Логотип SuLy" width="56" height="56" />
           <span>
             <strong>SULY</strong>
             <small>вьетнамская кухня</small>
@@ -43,7 +43,7 @@
             src="assets/logo-crop.jpg"
             alt="SuLy — вьетнамская кухня"
             width="320"
-            height="385"
+            height="320"
           />
           <p class="hero__eyebrow">Кафе в Ульяновске</p>
           <h1>Вкус Вьетнама рядом с домом</h1>
@@ -58,7 +58,7 @@
       </section>
 
       <section class="about" id="about">
-        <div class="wrap about__grid">
+        <div class="about__panel">
           <div class="about__intro">
             <p class="section-kicker">О нас</p>
             <h2>Кафе SuLy</h2>
@@ -73,32 +73,78 @@
               продукты способны создать волшебство на вашей тарелке. Тщательный выбор ингредиентов
               гарантирует непревзойденный вкус и питательность.
             </p>
-            <ul class="about__meta">
-              <li>
-                <span>Режим работы</span>
-                <strong>Ежедневно с 10:30 до 22:30</strong>
-              </li>
-              <li>
-                <span>Телефон</span>
-                <strong><a href="tel:+79603637098">+7 (960) 363-70-98</a></strong>
-              </li>
-              <li>
-                <span>ВКонтакте</span>
-                <strong
-                  ><a href="https://vk.ru/suly73vietnam" target="_blank" rel="noreferrer"
-                    >vk.ru/suly73vietnam</a
-                  ></strong
-                >
-              </li>
-            </ul>
-            <div class="about__addresses">
-              <h3>Адреса в Ульяновске</h3>
-              <ol>
-                <li>просп. Ливанова, 5, микрорайон Новый Город</li>
-                <li>Юго-западная ул., 18, 1 этаж, Засвияжский район</li>
-                <li>ул. Александра Невского, 4А, корп. 1, микрорайон Новая Жизнь-2</li>
-              </ol>
-            </div>
+          </div>
+        </div>
+        <div class="wrap locations">
+          <p class="section-kicker">Адреса</p>
+          <h2>Кафе в Ульяновске</h2>
+          <div class="locations__grid">
+            <article class="location-card">
+              <p class="location-card__district">Новый Город</p>
+              <h3>просп. Ливанова, 5</h3>
+              <p class="location-card__place">1 этаж, Заволжский район</p>
+              <dl class="location-card__meta">
+                <div>
+                  <dt>Режим работы</dt>
+                  <dd>Ежедневно с 11:00 до 22:00</dd>
+                </div>
+                <div>
+                  <dt>Телефон</dt>
+                  <dd><a href="tel:+79603668899">+7 (960) 366-88-99</a></dd>
+                </div>
+              </dl>
+              <a
+                class="location-card__map"
+                href="https://yandex.ru/maps/org/suly/171813211799/"
+                target="_blank"
+                rel="noreferrer"
+                >Смотреть на Яндекс Картах</a
+              >
+            </article>
+            <article class="location-card">
+              <p class="location-card__district">Засвияжье</p>
+              <h3>Юго-западная ул., 18</h3>
+              <p class="location-card__place">1 этаж, Засвияжский район</p>
+              <dl class="location-card__meta">
+                <div>
+                  <dt>Режим работы</dt>
+                  <dd>Ежедневно с 10:30 до 22:00</dd>
+                </div>
+                <div>
+                  <dt>Телефон</dt>
+                  <dd><a href="tel:+79603637098">+7 (960) 363-70-98</a></dd>
+                </div>
+              </dl>
+              <a
+                class="location-card__map"
+                href="https://yandex.ru/maps/org/suly/6233576498/"
+                target="_blank"
+                rel="noreferrer"
+                >Смотреть на Яндекс Картах</a
+              >
+            </article>
+            <article class="location-card">
+              <p class="location-card__district">Новая Жизнь-2</p>
+              <h3>ул. Александра Невского, 4А, корп. 1</h3>
+              <p class="location-card__place">1 этаж, Засвияжский район</p>
+              <dl class="location-card__meta">
+                <div>
+                  <dt>Режим работы</dt>
+                  <dd>Ежедневно с 10:30 до 22:00</dd>
+                </div>
+                <div>
+                  <dt>Телефон</dt>
+                  <dd><a href="tel:+79603665599">+7 (960) 366-55-99</a></dd>
+                </div>
+              </dl>
+              <a
+                class="location-card__map"
+                href="https://yandex.ru/maps/org/suly/6910288402/"
+                target="_blank"
+                rel="noreferrer"
+                >Смотреть на Яндекс Картах</a
+              >
+            </article>
           </div>
         </div>
       </section>
@@ -127,9 +173,8 @@
 
     <footer class="footer">
       <div class="wrap footer__inner">
-        <img src="assets/logo-crop.jpg" alt="" width="72" height="87" />
+        <img src="assets/logo-crop.jpg" alt="" width="72" height="72" />
         <p>SuLy · вьетнамская кухня · Ульяновск</p>
-        <a href="https://vk.ru/suly73vietnam" target="_blank" rel="noreferrer">Мы во ВКонтакте</a>
       </div>
     </footer>
 
