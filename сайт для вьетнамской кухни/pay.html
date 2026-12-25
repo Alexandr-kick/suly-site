@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Оплата заказа — SuLy</title>
+    <link rel="icon" href="assets/logo-crop.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=7" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrap header__inner">
+        <a class="brand" href="index.html" aria-label="SuLy — на главную">
+          <img src="assets/logo-crop.jpg" alt="Логотип SuLy" width="56" height="56" />
+          <span>
+            <strong>SULY</strong>
+            <small>вьетнамская кухня</small>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main class="checkout wrap">
+      <p class="section-kicker">Оплата</p>
+      <h1 id="pay-title">Оплата заказа</h1>
+      <p class="checkout__lead" id="pay-lead"></p>
+
+      <section class="checkout__card pay-box">
+        <p class="pay-box__amount">К оплате: <strong id="pay-amount">0 ₽</strong></p>
+        <div id="pay-card" hidden>
+          <p>Оплата банковской картой проходит на защищённой странице. Данные карты на сайте SuLy не вводятся.</p>
+        </div>
+        <div id="pay-sbp" hidden>
+          <div class="sbp-qr" aria-hidden="true"></div>
+          <p>Для оплаты через СБП откройте приложение банка и подтвердите платёж.</p>
+        </div>
+        <p class="pay-box__note" id="pay-note"></p>
+        <button class="btn btn--primary" type="button" id="pay-confirm">Подтвердить оплату</button>
+        <a class="btn btn--ghost" href="checkout.html">Вернуться к заказу</a>
+      </section>
+    </main>
+
+    <script src="js/cart.js"></script>
+    <script src="js/pay.js"></script>
+  </body>
+</html>

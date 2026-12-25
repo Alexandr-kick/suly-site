@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Оформление заказа — SuLy</title>
+    <link rel="icon" href="assets/logo-crop.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=7" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="wrap header__inner">
+        <a class="brand" href="index.html" aria-label="SuLy — на главную">
+          <img src="assets/logo-crop.jpg" alt="Логотип SuLy" width="56" height="56" />
+          <span>
+            <strong>SULY</strong>
+            <small>вьетнамская кухня</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav-btn" href="index.html#menu">Меню</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="checkout wrap">
+      <p class="section-kicker">Заказ</p>
+      <h1>Оформление и оплата</h1>
+      <p class="checkout__lead">Проверьте корзину, выберите кафе и оплатите заказ картой или через СБП.</p>
+
+      <div class="checkout__grid">
+        <section class="checkout__card">
+          <h2>Корзина</h2>
+          <div id="checkout-items"></div>
+          <p class="checkout__empty" id="checkout-empty" hidden>Корзина пуста. Добавьте блюда из меню.</p>
+          <p class="checkout__total">Итого: <strong id="checkout-total">0 ₽</strong></p>
+        </section>
+
+        <form class="checkout__card" id="checkout-form">
+          <h2>Данные заказа</h2>
+          <label>
+            Имя
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Телефон
+            <input name="phone" type="tel" autocomplete="tel" required placeholder="+7" />
+          </label>
+          <label>
+            Кафе для самовывоза
+            <select name="cafe" required>
+              <option value="Ливанова, 5">просп. Ливанова, 5</option>
+              <option value="Юго-западная, 18">Юго-западная ул., 18</option>
+              <option value="Александра Невского, 4А">ул. Александра Невского, 4А, корп. 1</option>
+            </select>
+          </label>
+          <label>
+            Комментарий
+            <textarea name="comment" rows="3" placeholder="Пожелания к заказу"></textarea>
+          </label>
+
+          <fieldset class="pay-methods">
+            <legend>Способ оплаты</legend>
+            <label class="pay-method">
+              <input type="radio" name="method" value="bank_card" checked />
+              <span>Банковская карта</span>
+            </label>
+            <label class="pay-method">
+              <input type="radio" name="method" value="sbp" />
+              <span>СБП</span>
+            </label>
+          </fieldset>
+
+          <p class="checkout__error" id="checkout-error" hidden></p>
+          <button class="btn btn--primary checkout__submit" type="submit">Перейти к оплате</button>
+        </form>
+      </div>
+    </main>
+
+    <script src="js/cart.js"></script>
+    <script src="js/payment-config.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>
